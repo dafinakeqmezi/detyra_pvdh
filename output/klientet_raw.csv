@@ -1,0 +1,409 @@
+meter_id,tipi_klientit,zona,konsumi_historik_kwh
+M0001,Familjare,Zona 1,22.5
+M0002,shtepi_familjare,Zona 7,15.7
+M0003,SHTEPI,Zona 6,18.0
+M0004,Shtëpi familjare,Zona 4,17.0
+M0005,shtepi familjare,Zona 4,20.3
+M0006,shtepi_familjare,Zona 7,29.5
+M0007,Shtëpi familjare,Zona 5,18.6
+M0008,shtepi familjare,Zona 6,22.6
+0009,Shtëpi familjare,Zona 2,8.8
+M0010,shtepi_familjare,Zona 1,17.7
+M0011,shtepi_familjare,Zona 5,13.4
+M-0012,shtepi_familjare,Zona 5,11.7
+M0013,SHTEPI,Zona 6,13.2
+M0014,shtepi familjare,Zona 5,16.0
+m0015,Familjare,Zona 6,24.8
+M0016,shtepi_familjare,Zona 7,
+0017,shtepi_familjare,Zona 5,18.2
+M0018,Shtëpi familjare,Zona 2,15.2
+M0019,SHTEPI,Zona 7,16.0
+M0020,shtepi_familjare,Zona 4,25.6
+M0021,shtepi_familjare,Zona 5,21.7
+M0022,shtepi_familjare,Zona 3,28.7
+M0023,Shtëpi familjare,Zona 2,17.1
+M0024,SHTEPI,Zona 8,14.1
+M0025,shtepi_familjare,Zona 7,16.6
+M0026,Shtëpi familjare,Zona 6,19.6
+M-0027,shtepi_familjare,Zona 4,19.1
+M0028,shtepi familjare,Zona 7,12.3
+M0029,Shtëpi familjare,Zona 5,18.6
+M0030,shtepi_familjare,Zona 4,19.5
+M-0031,SHTEPI,Zona 4,43.4
+M-0032,Shtëpi familjare,Zona 2,34.7
+M0033,shtepi_familjare,Zona 1,13.4
+M0034,shtepi_familjare,Zona 5,16.3
+M0034,shtepi_familjare,Zona 5,16.3
+M0035,shtepi_familjare,Zona 8,
+M0036,shtepi_familjare,Zona 1,14.6
+M0037,shtepi_familjare,Zona 5,20.1
+M0038,shtepi familjare,Zona 7,27.5
+m0039,shtepi_familjare,Zona 3,13.9
+M-0040,shtepi_familjare,Zona 6,14.3
+M0041,shtepi_familjare,Zona 2,8.5
+M0042,shtepi_familjare,Zona 5,17.0
+M0043,shtepi_familjare,Zona 6,12.4
+M0044,SHTEPI,Zona 3,15.0
+M0045,Familjare,Zona 1,13.2
+M0046,shtepi_familjare,Zona 5,17.4
+M0047,shtepi_familjare,Zona 4,9.7
+M0048,shtepi_familjare,Zona 8,10.8
+M0049,shtepi_familjare,Zona 6,37.9
+M0050,shtepi_familjare,Zona 7,11.5
+M0051,shtepi familjare,Zona 7,12.3
+M0052,shtepi_familjare,Zona 2,34.2
+M-0053,Shtëpi familjare,Zona 3,49.8
+M0054,Familjare,Zona 4,11.9
+M0055,Familjare,Zona 4,15.8
+m0056,shtepi_familjare,Zona 1,20.3
+M-0057,Shtëpi familjare,Zona 5,33.0
+m0058,Familjare,Zona 2,12.7
+M0059,shtepi_familjare,Zona 6,16.5
+M0060,shtepi_familjare,Zona 6,23.6
+M0061,shtepi_familjare,Zona 8,21.0
+M0062,Shtëpi familjare,Zona 6,15.8
+M0063,shtepi familjare,Zona 3,17.2
+M0064,shtepi familjare,Zona 8,11.1
+M0065,Familjare,Zona 4,16.6
+M0066,Familjare,Zona 3,16.4
+M-0067,shtepi_familjare,Zona 5,19.5
+M0068,shtepi_familjare,Zona 3,14.8
+m0069,shtepi_familjare,Zona 1,
+M0070,shtepi_familjare,Zona 4,25.7
+M0071,shtepi_familjare,Zona 7,19.0
+M0072,Familjare,Zona 2,20.4
+M-0073,shtepi_familjare,Zona 4,
+M0074,shtepi familjare,Zona 2,18.0
+M0075,SHTEPI,Zona 6,14.0
+M0076,shtepi_familjare,Zona 4,20.1
+M0077,Familjare,Zona 5,17.4
+M0078,shtepi_familjare,Zona 2,37.4
+M0079,shtepi_familjare,Zona 5,31.2
+M-0080,shtepi familjare,Zona 6,20.6
+M0081,SHTEPI,Zona 8,13.8
+M-0082,shtepi familjare,Zona 4,12.2
+M0083,shtepi_familjare,Zona 2,27.3
+0084,Shtëpi familjare,Zona 7,19.7
+M0085,shtepi_familjare,Zona 6,21.3
+M0085,shtepi_familjare,Zona 6,21.3
+m0086,shtepi familjare,Zona 6,9.8
+M0087,SHTEPI,Zona 1,24.9
+m0088,Shtëpi familjare,Zona 3,21.1
+m0089,Shtëpi familjare,Zona 7,12.2
+M0090,shtepi_familjare,Zona 7,
+M0091,SHTEPI,Zona 4,19.7
+M0092,shtepi_familjare,Zona 5,18.3
+m0093,Shtëpi familjare,Zona 7,16.3
+M0094,shtepi_familjare,Zona 5,17.4
+M0094,shtepi_familjare,Zona 5,17.4
+0095,Familjare,Zona 8,16.5
+0095,Familjare,Zona 8,16.5
+M0096,SHTEPI,Zona 3,19.0
+M0097,Familjare,Zona 2,30.1
+M0098,shtepi_familjare,Zona 6,
+0099,Familjare,Zona 6,16.6
+M0100,shtepi_familjare,Zona 2,19.1
+M0101,Shtëpi familjare,Zona 7,20.0
+M0102,shtepi_familjare,Zona 2,15.8
+M0103,shtepi_familjare,Zona 7,9.7
+M0104,shtepi_familjare,Zona 1,20.2
+M0105,shtepi_familjare,Zona 7,32.9
+M0106,shtepi_familjare,Zona 7,10.5
+m0107,shtepi familjare,Zona 7,24.4
+M-0108,shtepi_familjare,Zona 5,16.0
+M0109,Familjare,Zona 4,17.6
+M0110,shtepi_familjare,Zona 6,12.5
+M0111,shtepi familjare,Zona 3,16.0
+M0112,Shtëpi familjare,Zona 7,28.4
+M0113,shtepi_familjare,Zona 5,22.1
+M-0114,shtepi_familjare,Zona 4,33.0
+M0115,shtepi_familjare,Zona 5,27.2
+M0116,shtepi_familjare,Zona 5,21.0
+M0117,shtepi_familjare,Zona 1,33.1
+M-0118,shtepi_familjare,Zona 2,21.0
+M-0119,shtepi_familjare,Zona 2,24.1
+m0120,Shtëpi familjare,Zona 1,16.2
+M0121,shtepi_familjare,Zona 4,
+M0122,shtepi_familjare,Zona 6,14.1
+M-0123,shtepi_familjare,Zona 6,25.5
+M0124,shtepi_familjare,Zona 4,11.9
+M0125,Familjare,Zona 7,23.7
+M0126,shtepi_familjare,Zona 5,16.8
+M0127,SHTEPI,Zona 1,27.1
+M0128,shtepi_familjare,Zona 7,23.4
+M0129,shtepi_familjare,Zona 5,34.0
+M-0130,shtepi familjare,Zona 6,23.2
+M0131,shtepi_familjare,Zona 5,10.4
+M0132,shtepi_familjare,Zona 5,17.6
+M0133,shtepi familjare,Zona 1,11.9
+M-0134,shtepi_familjare,Zona 5,15.0
+M0135,shtepi_familjare,Zona 7,30.5
+M0136,SHTEPI,Zona 3,22.5
+M0137,SHTEPI,Zona 5,14.1
+0138,Familjare,Zona 1,12.6
+M0139,shtepi_familjare,Zona 3,18.2
+M0140,shtepi familjare,Zona 4,
+M0141,Shtëpi familjare,Zona 8,14.2
+M0142,SHTEPI,Zona 2,20.1
+M0143,shtepi_familjare,Zona 3,27.0
+M0144,shtepi_familjare,Zona 5,22.3
+M0145,shtepi_familjare,Zona 8,8.1
+m0146,shtepi_familjare,Zona 7,20.0
+M0147,shtepi_familjare,Zona 1,18.5
+M0148,Shtëpi familjare,Zona 2,20.8
+M0149,shtepi familjare,Zona 7,31.7
+M0150,Shtëpi familjare,Zona 1,8.7
+M0151,shtepi_familjare,Zona 7,14.6
+M-0152,shtepi familjare,Zona 3,22.1
+M-0153,shtepi_familjare,Zona 8,10.3
+M0154,shtepi_familjare,Zona 3,30.2
+M0155,shtepi_familjare,Zona 4,20.5
+M-0156,shtepi_familjare,Zona 6,24.2
+M0157,shtepi familjare,Zona 2,14.7
+M0158,Familjare,Zona 5,23.9
+M0159,Familjare,Zona 5,26.2
+m0160,shtepi_familjare,Zona 7,19.5
+m0161,shtepi_familjare,Zona 8,19.5
+m0162,shtepi_familjare,Zona 5,19.8
+m0163,SHTEPI,Zona 4,13.3
+M0164,shtepi_familjare,Zona 4,17.1
+M0165,shtepi_familjare,Zona 4,17.1
+M0166,shtepi_familjare,Zona 7,20.6
+M0167,shtepi familjare,Zona 3,25.5
+M0168,shtepi_familjare,Zona 2,12.4
+M0169,shtepi_familjare,Zona 3,17.2
+M0170,shtepi_familjare,Zona 1,30.2
+M-0171,shtepi familjare,Zona 1,13.9
+M0172,shtepi_familjare,Zona 1,13.5
+0173,shtepi_familjare,Zona 7,19.3
+M0174,shtepi_familjare,Zona 6,24.2
+M0175,shtepi_familjare,Zona 6,18.1
+M0176,shtepi_familjare,Zona 4,28.7
+M-0177,shtepi_familjare,Zona 6,24.3
+M0178,SHTEPI,Zona 2,24.2
+M0179,Shtëpi familjare,Zona 8,21.9
+M0180,Shtëpi familjare,Zona 5,40.7
+M0181,apartament,Zona 8,6.5
+M0182,apartament,Zona 2,3.5
+M0183,apartament,Zona 4,12.3
+M-0184,apartament,Zona 6,6.0
+M-0185,apt,Zona 4,7.3
+M0186,apt,Zona 4,11.1
+M0187,APARTAMENT,Zona 2,4.0
+M0188,apartament,Zona 4,4.5
+M0189,apartament,Zona 2,4.0
+m0190,apartament,Zona 3,5.3
+0191,apartament,Zona 6,8.2
+M0192,apartament,Zona 6,8.4
+M0193,APARTAMENT,Zona 5,7.7
+M0194,APARTAMENT,Zona 3,4.3
+M0195,apartament,Zona 8,3.1
+M0196,apartament,Zona 1,7.1
+M0197,apartament,Zona 3,5.9
+M-0198,apartament,Zona 1,
+M0199,apartament,Zona 3,
+M-0200,apt,Zona 8,7.3
+M0201,apartament,Zona 3,9.1
+m0202,apartament,Zona 8,7.6
+M0203,apt,Zona 4,8.4
+M0204,Apartament,Zona 6,5.5
+M0205,apartament,Zona 4,6.6
+M0206,apt,Zona 3,7.5
+M0207,apartament,Zona 7,9.3
+M0208,apartament,Zona 8,
+M0209,apartament,Zona 3,8.4
+M0210,apartament,Zona 7,6.4
+M0210,apartament,Zona 7,6.4
+M0211,apt,Zona 3,6.7
+M0211,apt,Zona 3,6.7
+M0212,apartament,Zona 6,9.4
+M0213,Apartament,Zona 7,3.5
+M0214,apt,Zona 4,4.4
+M0215,APARTAMENT,Zona 6,4.2
+M0216,apartament,Zona 3,3.1
+M0217,apartament,Zona 1,5.5
+m0218,apt,Zona 1,9.1
+M0219,apartament,Zona 4,6.3
+M0220,Apartament,Zona 8,7.5
+M-0221,Apartament,Zona 2,10.2
+0222,apartament,Zona 4,11.1
+0223,apartament,Zona 6,6.8
+0224,apartament,Zona 2,11.2
+M0225,apartament,Zona 6,7.2
+M0226,apt,Zona 3,5.2
+M0227,APARTAMENT,Zona 7,5.7
+M-0228,apartament,Zona 5,4.2
+m0229,apartament,Zona 5,5.1
+M0230,apartament,Zona 2,6.2
+M0231,apartament,Zona 4,9.3
+M0232,apartament,Zona 7,12.8
+m0233,APARTAMENT,Zona 1,4.3
+M0234,apartament,Zona 7,8.0
+M0235,apartament,Zona 4,4.9
+M0236,apartament,Zona 6,8.3
+M0237,apartament,Zona 6,6.7
+M0238,apartament,Zona 4,3.7
+M0239,apartament,Zona 3,9.7
+M0240,apartament,Zona 6,5.7
+M0241,apartament,Zona 2,5.8
+M0242,apartament,Zona 5,4.8
+M0243,APARTAMENT,Zona 1,5.6
+0244,apartament,Zona 6,8.1
+M0245,apartament,Zona 6,6.6
+M0246,APARTAMENT,Zona 1,7.9
+M-0247,apt,Zona 7,
+m0248,Apartament,Zona 4,11.1
+M0249,apartament,Zona 7,6.2
+M0250,apartament,Zona 1,4.2
+m0251,apartament,Zona 2,10.2
+0252,apartament,Zona 4,6.2
+M0253,apartament,Zona 2,10.3
+M0254,apartament,Zona 3,8.0
+M0255,apartament,Zona 6,6.7
+M0256,apartament,Zona 2,7.9
+M0257,apartament,Zona 6,
+M0258,Apartament,Zona 1,14.5
+m0259,apartament,Zona 2,7.2
+m0260,Apartament,Zona 5,7.4
+M0261,apartament,Zona 7,10.2
+M0262,apartament,Zona 2,5.2
+M0263,apt,Zona 3,7.9
+M0264,Apartament,Zona 8,6.9
+m0265,apartament,Zona 8,7.8
+M0266,apartament,Zona 5,
+M0267,apartament,Zona 4,4.0
+m0268,Apartament,Zona 3,3.4
+M0269,apartament,Zona 5,4.7
+M0270,apartament,Zona 5,6.0
+M-0271,apartament,Zona 3,6.3
+M0272,apartament,Zona 1,13.8
+M0273,apartament,Zona 2,10.3
+M0274,Apartament,Zona 8,5.0
+m0275,apartament,Zona 4,7.9
+M-0276,apartament,Zona 4,6.1
+M0277,apartament,Zona 4,
+m0278,apartament,Zona 7,7.5
+M-0279,apartament,Zona 1,8.7
+M0280,APARTAMENT,Zona 1,6.2
+M0281,apt,Zona 3,10.2
+M0281,apt,Zona 3,10.2
+M0282,apartament,Zona 4,4.7
+M-0283,APARTAMENT,Zona 6,7.0
+M0284,apt,Zona 4,17.4
+M0285,apartament,Zona 4,7.6
+M0286,Apartament,Zona 8,11.6
+m0287,apartament,Zona 2,7.2
+M0288,apt,Zona 5,8.6
+M0289,APARTAMENT,Zona 5,6.9
+M0290,apartament,Zona 4,6.6
+M0291,apartament,Zona 7,5.3
+M0292,apartament,Zona 3,8.1
+M0293,apartament,Zona 8,5.2
+M0294,apartament,Zona 3,8.8
+M0295,apartament,Zona 5,10.2
+M0296,apartament,Zona 5,8.0
+M-0297,APARTAMENT,Zona 7,6.3
+M0298,apt,Zona 4,8.2
+M0299,apartament,Zona 3,6.3
+M0300,Apartament,Zona 1,9.7
+m0301,biznes,Zona 3,21.6
+M0302,BIZNES,Zona 7,39.3
+M0303,biznes,Zona 1,
+M0304,BIZNES,Zona 8,24.7
+M0305,biznes,Zona 5,77.6
+M0306,biznes,Zona 2,64.4
+M0307,biznes,Zona 3,33.7
+M0308,biznes,Zona 5,24.7
+M0309,biznes,Zona 3,13.7
+M0310,Biznes,Zona 1,36.2
+M0311,Biznes,Zona 6,118.5
+M0312,biznes,Zona 6,
+M0313,biznes,Zona 1,36.0
+M0314,biznes,Zona 3,54.2
+0315,dyqan,Zona 2,24.1
+M0316,biznes,Zona 6,40.0
+M0317,biznes,Zona 6,46.8
+m0318,biznes,Zona 6,43.5
+M0319,BIZNES,Zona 8,61.7
+M0320,biznes,Zona 7,51.7
+M0321,dyqan,Zona 3,58.8
+M0322,biznes,Zona 1,34.2
+M0323,BIZNES,Zona 5,64.4
+M0324,dyqan,Zona 8,86.3
+M0325,biznes,Zona 8,30.5
+M0326,biznes,Zona 2,31.6
+M0327,biznes,Zona 2,76.8
+M0328,biznes,Zona 1,41.7
+M0329,biznes,Zona 2,78.9
+m0330,BIZNES,Zona 5,37.7
+m0330,BIZNES,Zona 5,37.7
+M0331,biznes,Zona 5,80.5
+m0332,biznes,Zona 3,47.4
+M0333,Biznes,Zona 3,49.9
+M0334,dyqan,Zona 7,84.1
+M0335,biznes,Zona 4,38.9
+M0336,biznes,Zona 7,30.9
+M0337,biznes,Zona 8,37.6
+M0338,biznes,Zona 3,53.9
+M0339,Biznes,Zona 2,
+M0340,biznes,Zona 8,58.1
+M0341,BIZNES,Zona 6,36.3
+M0342,biznes,Zona 3,71.2
+M0343,biznes,Zona 5,17.3
+M0344,dyqan,Zona 5,32.9
+M0345,BIZNES,Zona 8,22.9
+M0346,BIZNES,Zona 3,32.3
+0347,biznes,Zona 8,49.7
+m0348,biznes,Zona 8,41.9
+M0349,biznes,Zona 2,40.7
+M0350,biznes,Zona 2,42.2
+M-0351,biznes,Zona 5,48.8
+M-0352,dyqan,Zona 1,30.1
+M0353,Biznes,Zona 3,59.7
+M0354,BIZNES,Zona 4,58.7
+m0355,biznes,Zona 8,52.5
+M0356,biznes,Zona 8,56.2
+M0357,biznes,Zona 2,50.7
+M0358,dyqan,Zona 8,101.6
+M-0359,biznes,Zona 1,43.5
+M0360,biznes,Zona 6,39.8
+m0361,biznes,Zona 7,33.3
+M0362,biznes,Zona 8,29.8
+M0363,biznes,Zona 2,27.4
+0364,biznes,Zona 8,31.5
+0365,BIZNES,Zona 1,43.7
+M0366,Biznes,Zona 5,51.4
+0367,BIZNES,Zona 4,45.9
+M-0368,biznes,Zona 3,33.1
+M0369,dyqan,Zona 1,64.5
+M0370,biznes,Zona 7,60.5
+M0371,punetori,Zona 3,122.9
+M-0372,punetori,Zona 6,
+M0373,punetori,Zona 4,157.5
+M0374,punetori,Zona 3,138.8
+M-0375,punetori,Zona 8,78.3
+M0376,PUNETORI,Zona 1,126.9
+M0377,Punëtori,Zona 6,
+M0378,punetori,Zona 6,94.9
+m0379,punetori,Zona 4,138.9
+M0380,Punëtori,Zona 3,78.1
+M0381,Punëtori,Zona 1,207.5
+M0382,punetori,Zona 8,201.2
+m0383,furre,Zona 8,119.0
+M0384,Punëtori,Zona 2,147.6
+M-0385,punetori,Zona 1,55.9
+M-0386,PUNETORI,Zona 1,86.7
+M0387,punetori,Zona 1,117.3
+M0388,punetori,Zona 7,89.3
+M0389,punetori,Zona 8,166.9
+M0390,PUNETORI,Zona 2,261.5
+m0391,punetori,Zona 6,86.1
+M0392,punetori,Zona 2,97.0
+0393,furre,Zona 3,141.2
+M0394,punetori,Zona 5,228.5
+M0395,PUNETORI,Zona 6,84.7
+M0396,PUNETORI,Zona 7,141.8
+M0397,furre,Zona 1,245.9
+M0398,PUNETORI,Zona 2,72.9
+0399,PUNETORI,Zona 3,83.0
+M0400,furre,Zona 3,112.1
