@@ -50,6 +50,8 @@ Pastaj:
 2. Zgjidh kernel-in `.venv`.
 3. Kliko **Run All**.
 
+Kërkohet **matplotlib ≥ 3.9** (për `tick_labels` te boxplot). Notebook-u është testuar me scikit-learn 1.8.0 dhe 1.9.1, pandas 3.0.1, 3.0.5 dhe 3.1.1, matplotlib 3.11.2 dhe numpy 2.5.5.
+
 Ekzekutimi zgjat rreth 1 minutë. Me `SEED = 42` rezultatet dalin gjithmonë njësoj. Notebook-u e krijon vetë datasetin, ndaj nuk ka nevojë për skedarë të jashtëm.
 
 ---
@@ -119,7 +121,7 @@ Dataseti krijohet qëllimisht me problemet tipike të sistemeve reale, dhe këto
 2. **K-Means** (`n_init=10`) për K = 2, 3, 4, 5, 7, 10, dhe **Silhouette Score** për secilin.
 3. **Zbulimi i anomalive**: si anomali shënohen 5% e ditëve më të largëta nga centroidi i klasterit të vet.
 4. **Saktësia** matet me Precision, Recall, F1 dhe ROC-AUC kundrejt inspektimeve.
-5. **Stabiliteti** matet me 20 ekzekutime bootstrap (80% e të dhënave): devijimi standard i F1, indeksi Jaccard i anomalive dhe ARI i klasterave.
+5. **Stabiliteti** matet me 20 ekzekutime me nënmostra (**subsampling**: 80% e të dhënave, pa kthim): devijimi standard i F1, indeksi Jaccard i anomalive dhe ARI i klasterave. Kjo nuk është bootstrap i mirëfilltë, që merr mostër me kthim. Zgjodhëm subsampling që asnjë ditë të mos përsëritet në mostër.
 6. **Testi shtesë**: a e kompenson maskimin trajtimi i klasterave të vegjël (< 5%) si të dyshimtë?
 
 ---
@@ -131,8 +133,8 @@ Dataseti krijohet qëllimisht me problemet tipike të sistemeve reale, dhe këto
 | K | Silhouette | F1 | ROC-AUC | Alarme të rreme | F1 std | Jaccard (stabiliteti) |
 |---|---|---|---|---|---|---|
 | 2 | 0.377 | 0.858 | 0.993 | 22 | 0.004 | **0.995** |
-| 3 | 0.343 | **0.873** | **0.995** | **20** | **0.003** | 0.990 |
-| 4 | 0.363 | 0.669 | 0.793 | 48 | 0.002 | 0.974 |
+| 3 | 0.343 | **0.873** | **0.995** | **20** | 0.003 | 0.990 |
+| 4 | 0.363 | 0.669 | 0.793 | 48 | **0.002** | 0.974 |
 | 5 | **0.387** | 0.320 | 0.594 | 96 | 0.102 | 0.810 |
 | 7 | 0.340 | 0.327 | 0.658 | 95 | 0.007 | 0.938 |
 | 10 | 0.317 | 0.124 | 0.516 | 123 | 0.015 | 0.789 |
@@ -159,11 +161,20 @@ Dataseti krijohet qëllimisht me problemet tipike të sistemeve reale, dhe këto
   - bypass-i te **K = 5**;
   - kriptominierët te **K = 10**.
 - **Elbow dhe Silhouette zgjodhën të dyja K = 5**, ku F1 është vetëm 0.32. Ato matin cilësinë e grupimit, jo zbulimin e anomalive. Silhouette rritet pikërisht sepse anomalitë grupohen në klasterat e tyre.
-- **Stabiliteti.** K-të e vogla (2–4) janë shumë të qëndrueshme. **K = 5 është më i paqëndrueshmi**: në 20 ekzekutime F1 lëviz nga 0.30 në 0.52. K të ndryshëm gjejnë anomali shumë të ndryshme (Jaccard K = 2 vs K = 10 = 0.13).
+- **Stabiliteti.** K-të e vogla (2–4) janë shumë të qëndrueshme. Cili K është më i paqëndrueshmi varet nga metrika:
+  - sipas **F1 std**, **K = 5**: në 20 nënmostra F1 lëviz nga 0.30 në 0.52;
+  - sipas **Jaccard** dhe **ARI**, **K = 10**: 0.79 dhe 0.84, kundrejt 0.81 dhe 0.88 te K = 5.
+
+  Përveç kësaj, K të ndryshëm gjejnë anomali shumë të ndryshme (Jaccard K = 2 vs K = 10 = 0.13).
 - **Alarmet e rreme** rriten nga 20 në 123. Ditët e pushimeve dalin alarme të rreme me çdo K.
 
 **Rekomandime:**
 - K-ja për zbulimin e anomalive nuk duhet zgjedhur vetëm me Elbow ose Silhouette.
 - Klasterat e vegjël duhet të trajtohen si të dyshimtë. Me këtë rregull, F1 me K = 5 u rrit nga 0.32 në 0.68.
-- Stabiliteti duhet vlerësuar me bootstrap para se të zgjidhet K.
+- Stabiliteti duhet vlerësuar me rimostrim (këtu subsampling) para se të zgjidhet K.
 - Veçoritë e kontekstit (krahasimi me historikun, ora e konsumit) janë po aq të rëndësishme sa vetë K.
+
+**Kufizimet:**
+- **Grupet e anomalive janë kompakte.** Anomalitë e të njëjtit lloj u krijuan shumë të ngjashme me njëra-tjetrën: p.sh. 15 shtëpitë me bypass fillojnë të njëjtën ditë dhe kanë të njëjtin profil. Pikërisht për këtë ato mund të formojnë klasterin e tyre, pra **efekti i maskimit vjen pjesërisht nga mënyra si është ndërtuar dataseti**. Me anomali më të shpërndara, maskimi ka gjasa të jetë më i dobët.
+- Dataseti është sintetik dhe mbulon vetëm një javë.
+- Pragu 5% është afër përqindjes së vërtetë të anomalive (4.9%). Në praktikë kjo përqindje nuk dihet paraprakisht.
